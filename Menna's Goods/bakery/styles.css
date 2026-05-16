@@ -1,0 +1,555 @@
+/* General Styles */
+body {
+    font-family: cursive;
+    margin: 0;
+    padding: 0;
+    background: url('background.jpg')  no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    line-height: 1.6;
+  }
+  
+  
+  
+  /* Header */
+  header {
+    
+    background-color: rgba(244, 184, 194, 0.9); 
+    padding: 1.5rem 0;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    
+   
+  
+  }
+  
+  header .logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem; 
+  }
+  
+  
+  header .logo {
+    width: 80px; 
+    height: 80px; 
+    border-radius: 50%; 
+    object-fit: cover;
+    border: 2px solid #ede0d4; 
+  }
+  
+  
+  header h1 {
+    font-size: 2.5rem;
+    margin: 0;
+    font-family: 'Pacifico', cursive;
+    color: #ededf0;
+  }
+  
+  nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1rem;
+  }
+  
+  nav a {
+    color: #ededf0;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+  }
+  
+  nav a:hover {
+    color: #1b0110;
+  }
+  
+  nav a.active {
+    color: #1b0110;
+  }
+  
+  /* Main Content */
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    width: 100%;
+    max-width: 800px;
+  }
+  
+  section {
+    background: #fff;
+    border-radius: 20px;
+    padding: 2rem;
+    width: 100%;
+    
+  }
+  
+  #christmasSpecials {
+    margin-top: 0rem;
+    width: 100vw; 
+    height: 60vh; 
+    margin-left: 0; 
+    margin-right: 0; 
+    position: relative; 
+  }
+  
+  #christmasSpecials img {
+    position: absolute; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%; 
+    object-fit: cover; 
+    
+  }
+  
+  
+  
+  
+  
+  h2 {
+    
+    color: #3d405b;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    text-align: center;
+    border-bottom: 2px solid #f397a9;
+    display: inline-block;
+    padding-bottom: 0.5rem;
+  }
+  
+  p, ul {
+    font-size: 1rem;
+    color: #000000;
+  }
+  
+  ul {
+    list-style-type: none;
+   
+  }
+  
+  li {
+    margin-bottom: 0.5rem;
+  
+  }
+  
+  
+  /*Menu Items Section */
+  .menu-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px ;
+    padding : 20px;
+    margin-top: 2rem;
+    align-items: center;
+  }
+   
+  
+  .menu-item {
+    background: #fff;
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    overflow: hidden;
+    padding: 15px;
+    color: #333;
+    padding: 1.5rem;
+    width: 300px;
+    
+  }
+  
+  .menu-item h3 {
+    font-size: 1.5em;
+      margin: 10px 0;
+      color: #555;
+  }
+  
+  .menu-item p {
+    font-size: 1em;
+    color: #555;
+  }
+  
+  .menu-item span {
+    display: block;
+      margin-top: 10px;
+      font-size: 1.2em;
+      color: #f397a9;
+      font-weight: bold;
+  }
+  
+  .product-image {
+    width: 100%;              /* Makes the image responsive */
+    height: auto;             /* Maintains aspect ratio */
+    max-height: 150px;        /* Limits height */
+    margin-bottom: 1rem;
+    object-fit: contain;      /* Ensures the whole image fits without cropping */
+    border-bottom: 2px solid #f4b8c2;
+    display: block; /* Centers horizontally with margin auto */
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  
+  /* Gift Cards Section */
+  #gift-cards {
+    text-align: center;
+    padding: 2rem;
+    color: white;
+  }
+  
+  .gift-options {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  
+  
+  .gift-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+  
+  .gift-card p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+  
+  button {
+    background: #f4b8c2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+  
+  .add-to-cart:hover {
+    background: #f397a9;
+  }
+  
+  /* Image styles for the gift card */
+  .gift-card-image {
+    width: 100%; 
+    height: auto; 
+    border-radius: 8px; 
+    margin-bottom: 15px; 
+  }
+  
+  /* General Cart Styles */
+  #cart {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  #cart h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 2rem;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 2rem;
+  }
+  
+  table th, table td {
+    padding: 1rem;
+    text-align: center;
+    border: 1px solid #ddd;
+  }
+  
+  #discount-section {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  #discount-section input {
+    padding: 0.5rem;
+    font-size: 1rem;
+    margin-right: 1rem;
+  }
+  
+  #discount-section button {
+    padding: 0.5rem 1rem;
+    background: #f4b8c2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  #discount-section button:hover {
+    background: #f397a9;
+  }
+  
+  #checkout-section {
+    text-align: center;
+  }
+  
+  #checkout-section button {
+    padding: 1rem 2rem;
+    background: #f4b8c2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    cursor: pointer;
+  }
+  
+  #checkout-section button:hover {
+    background: #f397a9;
+  }
+  
+  
+  
+  
+  /* About Us Page */
+  #about-us {
+    padding: 2rem;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    margin-top: 2rem;
+  }
+  
+  #our-team, #our-mission {
+    padding: 2rem;
+    background-color: rgba(250, 250, 250, 0.9);
+    border-radius: 10px;
+    margin-top: 2rem;
+  }
+  
+  #our-team ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  #our-team li {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    color: #3d405b;
+  }
+  
+  #our-team strong {
+    color: #e07a5f;
+  }
+  
+  #about-us p, #our-team p, #our-mission p {
+    font-size: 1rem;
+    color: #4f4a41;
+    line-height: 1.6;
+  }
+  
+  
+  
+  /* General FAQ Section Styling */
+  #faqs {
+    padding: 2rem;
+    max-width: 800px;
+    margin: 2rem auto;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  #faqs h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+  }
+  
+  .faq-item {
+    margin-bottom: 1.5rem;
+  }
+  
+  .faq-item h2 {
+    font-size: 1.5rem;
+    color: #3d405b;
+    margin-bottom: 0.5rem;
+    border-bottom: 2px solid #f397a9;
+    padding-bottom: 5px;
+  }
+  
+  .faq-item p {
+    font-size: 1rem;
+    color: #4f4a41;
+    line-height: 1.6;
+    padding-left: 1rem;
+  }
+  
+  
+  /* Footer */
+  footer {
+    background-color: #23738e;
+    text-align: center;
+    padding: 1.5rem 0;
+    width: 100%;
+    margin-top: 2rem;
+  }
+  
+  footer p {
+    margin: 0;
+    color:white;
+  }
+  
+  /* Buttons */
+  a.button {
+    display: inline-block;
+    background-color: #e07a5f;
+    color: #fff;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+  }
+  
+  a.button:hover {
+    background-color: #d64031;
+  }
+  
+ /* General button styling */
+ #darkModeToggle {
+  position: fixed; /* Position the button relative to the viewport */
+  top: 10px; /* Distance from the top */
+  right: 10px; /* Distance from the right */
+  width: 50px; /* Set button width */
+  height: 50px; /* Set button height */
+  background-color: transparent;
+  background-size: cover; /* Ensure image covers the button */
+  background-repeat: no-repeat; /* Prevent image tiling */
+  background-image: url('light-mode.png'); /* Default image for light mode */
+  
+  cursor: pointer; /* Change cursor to pointer */
+  transition: background-image 0.3s ease; /* Smooth transition for toggling */
+}
+
+/* Default light mode image */
+#darkModeToggle.light-mode {
+  background-image: url('light-mode.png');
+}
+
+/* Dark mode image */
+#darkModeToggle.dark-mode {
+  background-image: url('dark-mode.jpg');
+}
+
+  /* Dark Mode Styles */
+  body.dark-mode {
+   
+    background: url('background-dark.jpg')  no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+   
+  }
+
+  header.dark-mode {
+    
+    background-color: black;
+    color: black; 
+    padding: 1.5rem 0;
+    width: 100%;
+    
+    
+   
+  
+  }
+
+  footer.dark-mode{
+
+    background-color: #000000;
+    
+
+  }
+
+
+
+  #error-container {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.error-message {
+    color: white; /* Text color */
+    background-color: #ff4d4d; /* Red background */
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    max-width: 400px;
+    margin: 0 auto;
+    border: 1px solid darkred;
+}
+
+  
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+  }
+  .btn:hover {
+    background-color: #2980b9;
+  }
+  
+  /* Ensure navigation items are properly spaced */
+nav ul li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+/* Order history styles */
+.order {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.order-items {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.order-items th, .order-items td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.order-items th {
+    background-color: #f2f2f2;
+}
+
+#user-info {
+    padding: 10px;
+    background: #f8f8f8;
+    margin: 10px 0;
+    border-radius: 4px;
+}

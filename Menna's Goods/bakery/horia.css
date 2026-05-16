@@ -1,0 +1,144 @@
+/* General Styles */
+body {
+    font-family: cursive;
+    margin: 0;
+    padding: 0;
+    background: url('background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* Header for all pages */
+header {
+    background-color: rgba(244, 184, 194, 0.9);
+    padding: 1.5rem 0;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header .logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+header .logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ede0d4;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin: 0;
+    font-family: 'Pacifico', cursive;
+    color: #ededf0;
+}
+
+/* Navigation for all pages */
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+nav a {
+    color: #ededf0;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+    padding: 0.5rem 1rem;  /* Added padding for better clickable area */
+}
+
+nav a:hover {
+    color: #1b0110;
+}
+
+nav a.active {
+    color: #1b0110;
+}
+
+/* Form Container for page2.html and page3.html */
+.container {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 2rem;
+    width: 80%;
+    max-width: 900px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 2rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #3d405b;
+    font-family: 'Pacifico', cursive;
+    margin-bottom: 2rem;
+}
+
+/* Form styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+label {
+    font-size: 1.2rem;
+    color: #3d405b;
+    margin-bottom: 0.5rem;
+}
+
+select {
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: 2px solid #f4b8c2;
+    border-radius: 10px;
+    background-color: #fff;
+    color: #555;
+    transition: border-color 0.3s ease;
+}
+
+select:focus {
+    border-color: #f397a9;
+    outline: none;
+}
+
+/* Links for page navigation */
+div a {
+    text-decoration: none;
+    color: #f397a9;
+    font-weight: bold;
+    margin-top: 1.5rem;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+div a:hover {
+    color: #1b0110;
+}
+
+/* Footer for all pages */
+footer {
+    background-color: #23738e;
+    text-align: center;
+    padding: 1.5rem 0;
+    width: 80%;
+    margin-top: 2rem;
+}
+
+footer p {
+    margin: 0;
+    color: white;
+}

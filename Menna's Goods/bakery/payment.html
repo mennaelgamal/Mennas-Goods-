@@ -1,0 +1,94 @@
+<!DOCTYPE html> 
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+    <link rel="stylesheet" href="horia.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <button id="darkModeToggle" onclick="myFunction()"></button>
+
+    <header>
+        <div class="logo-container">
+            <a href="index.html">
+                <img src="logo.jpg" alt="Menna's Goods Logo" class="logo">
+              </a>
+            <h1>Menna's Goods</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="gift-cards.html" class="active">Gift Cards</a></li>
+                <li><a href="shipping.html">Shipping</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="faqs.html">FAQs</a></li>
+                <li id="nav-login"><a href="login.html">Login</a></li>
+                <li id="nav-register"><a href="register.html">Register</a></li>
+                <li id="nav-logout" style="display: none;"><a href="#">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+    <div class="container">
+        
+        <!-- Shipping Method Section -->
+        <div class="shipping-method">
+            <h3>Select Shipping Method</h3>
+            <form>
+                <label for="standard">Standard Shipping</label>
+                <input type="radio" id="standard" name="shipping" value="standard">
+
+                <label for="express">Express Shipping</label>
+                <input type="radio" id="express" name="shipping" value="express">
+
+                <label for="instant">Instant Shipping</label>
+                <input type="radio" id="instant" name="shipping" value="instant">
+
+                
+            </form>
+        </div>
+
+        <!-- Payment Method Section -->
+        <div class="payment-method">
+            <h3>Select Payment Method</h3>
+            <form>
+                <!-- Cash Payment Option -->
+                <label for="cash">Cash on Delivery</label>
+                <input type="radio" id="cash" name="payment" value="cash" required>
+
+                <!-- Visa Payment Option -->
+                <label for="visa">Visa or MasterCard</label>
+                <input type="radio" id="visa" name="payment" value="visa" required>
+
+                <button type="button" id="confirmButton">Confirm Order</button>
+            </form>
+            
+                
+            <a href="checkout.html">page 2 </a>
+
+            <div id="confirmationMessage" style="display:none;">
+                <h4>Order Confirmed Successfully!</h4>
+                <p>Thank you for your order, we will process it soon.</p>
+            </div>
+    
+         </div>
+        </main>
+         <footer>
+            <p>© 2024 Menna's Goods. All rights reserved.</p>
+          </footer>
+    
+         
+         <script src="dark.js"></script>
+         <script src="js.js"></script>
+         <script src="common.js"></script>
+         <script src="register.js"></script>
+</body>
+
+</html>

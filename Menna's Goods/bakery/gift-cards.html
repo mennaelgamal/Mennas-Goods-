@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gift Cards</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <button id="darkModeToggle" onclick="myFunction()"></button>
+    <header>
+        <div class="logo-container">
+            <a href="index.html">
+                <img src="logo.jpg" alt="Menna's Goods Logo" class="logo">
+              </a>
+            <h1>Menna's Goods</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="gift-cards.html" class="active">Gift Cards</a></li>
+                <li><a href="shipping.html">Shipping</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="faqs.html">FAQs</a></li>
+                <li id="nav-login"><a href="login.html">Login</a></li>
+                <li id="nav-register"><a href="register.html">Register</a></li>
+                <li id="nav-logout" style="display: none;"><a href="logout.php">Logout</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="gift-cards">
+            <h1>Gift Cards</h1>
+            <p>Give the gift of delicious treats! Choose a gift card amount below:</p>
+            <div class="gift-options">
+                <div class="menu-item">
+                    <img src="gf1.jpg" alt="$25 Gift Card" class="gift-card-image"> <!-- Image for the $25 card -->
+                    <h2>$25 Gift Card</h2>
+                    <p>Perfect for small treats!</p>
+                    <button class="add-to-cart" data-amount="25">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="gf2.webp" alt="$50 Gift Card" class="gift-card-image"> <!-- Image for the $50 card -->
+                    <h2>$50 Gift Card</h2>
+                    <p>For those with a bigger appetite.</p>
+                    <button class="add-to-cart" data-amount="50">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="gf3.jpg" alt="$100 Gift Card" class="gift-card-image"> <!-- Image for the $100 card -->
+                    <h2>$100 Gift Card</h2>
+                    <p>Make someone's day extra special.</p>
+                    <button class="add-to-cart" data-amount="100">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="gf4.jpg" alt="$200 Gift Card" class="gift-card-image"> <!-- Image for the $200 card -->
+                    <h2>$200 Gift Card</h2>
+                    <p>Sharing is caring.</p>
+                    <button class="add-to-cart" data-amount="200">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+        <section id="cart">
+            <h2>Shopping Cart</h2>
+            <ul id="cart-items"></ul>
+            <p id="total-price">Total: $0</p>
+            <button id="checkout" onclick="window.location.href='cart.html'">Checkout</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Menna's Goods. All rights reserved.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+    <script src="dark.js"></script>
+    <script src="common.js"></script>
+    <script src="register.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Menna's Goods</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <button id="darkModeToggle" onclick="myFunction()"></button>
+    <header>
+        <div class="logo-container">
+            <a href="index.html">
+                <img src="logo.jpg" alt="Menna's Goods Logo" class="logo">
+            </a>
+            <h1>Menna's Goods</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="gift-cards.html">Gift Cards</a></li>
+                <li><a href="shipping.html">Shipping</a></li>
+                <li><a href="cart.html" class="active">Cart</a></li>
+                <li><a href="faqs.html">FAQs</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="cart">
+            <h1>Your Shopping Cart</h1>
+            
+            <!-- Cart Items -->
+            <table id="cart-items-table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Quantity</th>
+                        <th>Price</th>
+                        <th>Remove</th>
+                    </tr>
+                </thead>
+                <tbody id="cart-items"></tbody>
+            </table>
+
+            <!-- Discount Code Section -->
+            <div id="discount-section">
+                <h3>Have a discount code?</h3>
+                <input type="text" id="discount-code" placeholder="Enter Discount Code">
+                <button id="apply-discount">Apply Discount</button>
+                <p id="discount-message"></p>
+            </div>
+
+            <!-- Total Price and Checkout -->
+            <div id="checkout-section">
+                <p id="total-price">Total: $0</p>
+                <button id="checkout" onclick="window.location.href='checkout.html'">Proceed to Checkout</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Menna's Goods. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="dark.js"></script>
+    <script src="common.js"></script>
+    <script src="cart.js"></script> <!-- Add cart.js to handle cart display -->
+</body>
+</html>

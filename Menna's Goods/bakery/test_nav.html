@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Test Nav</title></head>
+<body>
+  <ul>
+    <li id="nav-login"><a href="#">Login</a></li>
+    <li id="nav-register"><a href="#">Register</a></li>
+    <li id="nav-logout" style="display:none"><a href="#" id="logout-link">Logout</a></li>
+    <li id="nav-order-history" style="display:none"><a href="order_history.html">Order History</a></li>
+  </ul>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const userEmail = localStorage.getItem('userEmail');
+      const loginLink = document.getElementById('nav-login');
+      const registerLink = document.getElementById('nav-register');
+      const logoutLink = document.getElementById('nav-logout');
+      const orderHistoryLink = document.getElementById('nav-order-history');
+
+      if (userEmail) {
+        loginLink.style.display = 'none';
+        registerLink.style.display = 'none';
+        logoutLink.style.display = 'block';
+        orderHistoryLink.style.display = 'block';
+
+        // Add logout click behavior
+        document.getElementById('logout-link').addEventListener('click', (e) => {
+          e.preventDefault();
+          localStorage.removeItem('userEmail');
+          alert('Logged out!');
+          location.reload();
+        });
+
+      } else {
+        loginLink.style.display = 'block';
+        registerLink.style.display = 'block';
+        logoutLink.style.display = 'none';
+        orderHistoryLink.style.display = 'none';
+      }
+    });
+  </script>
+</body>
+</html>

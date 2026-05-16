@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - Menna's Goods</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+  
+</head>
+<body>
+    
+  <button id="darkModeToggle" onclick="myFunction()"></button>
+  
+  <header>
+    <div class="logo-container">
+      <a href="index.html">
+        <img src="logo.jpg" alt="Menna's Goods Logo" class="logo">
+      </a>
+      <h1>Menna's Goods</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="gift-cards.html">Gift Cards</a></li>
+        <li><a href="shipping.html">Shipping</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="faqs.html">FAQs</a></li>
+        <li id="nav-login"><a href="login.html">Login</a></li>
+        <li id="nav-register"><a href="register.html">Register</a></li>
+        <li id="nav-logout" style="display: none;"><a href="logout.php">Logout</a></li>
+
+      </ul>
+    </nav>
+  </header>
+  <main>
+   <section id="menu"> 
+      <h1>Categories</h1>
+      <div class="menu-items">
+        <div class="menu-item">
+         <a href="christmas-items.html" ><h3>Christmas Items</h3> </a>
+          <p>Celebrate the season with magical, limited-edition delights.</p>
+        </div>
+        <div class="menu-item">
+          <a href="cakes.html" ><h3>Cakes</h3> </a>
+          <p> Every slice tells a story of sweetness and joy</p>
+           </div>
+        <div class="menu-item">
+          <a href="bakery.html" ><h3>Bakery</h3> </a>
+          <p>Freshly baked goodness, made with love every day.</p>
+          </div>
+        <div class="menu-item">
+          <a href="winter-items.html" ><h3>Winter Items</h3> </a>
+          <p>Cozy up with our heartwarming winter specials.</p>
+        </div>
+        <!-- Add more menu items as needed -->
+      </div>
+   </section>
+  </main>
+  <footer>
+    <p>© 2024 Menna's Goods. All rights reserved.</p>
+  </footer>
+  <script src="dark.js"></script>
+  <script src="common.js"></script>
+  <script src="register.js"></script>
+</body>
+</html>

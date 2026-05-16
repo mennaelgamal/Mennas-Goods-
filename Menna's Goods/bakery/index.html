@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Menna's Goods</title>
+  <link rel="stylesheet" href="styles.css">
+  
+ 
+</head>
+<body> 
+  
+
+  
+
+
+  <audio id="bgMusic" autoplay>
+    <source src="shirbeeny/WhatsApp Audio 2025-04-16 at 15.27.10_e16fe8b0.mp3" type="audio/mp3">
+  </audio>
+  <button onclick="document.getElementById('bgMusic').play()">Play Music</button>
+  
+  
+  <button id="darkModeToggle" onclick="myFunction()"></button>
+
+
+
+
+  <header>
+    
+
+    <div class="logo-container">
+      <a href="index.html">
+        <img src="logo.jpg" alt="Menna's Goods Logo" class="logo">
+      </a>
+      <h1>Menna's Goods</h1>
+    </div>
+    <nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="gift-cards.html">Gift Cards</a></li>
+        <li><a href="shipping.html">Shipping</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="faqs.html">FAQs</a></li>
+        <li id="nav-login"><a href="login.html">Login</a></li>
+        <li id="nav-register"><a href="register.html">Register</a></li>
+        <li id="nav-logout" style="display:none;">
+            <a href="#" id="logout-link">Logout</a>
+        </li>
+        <li id="nav-order-history" style="display:none;">
+            <a href="order_history.php">Order History</a>
+        </li>
+    </ul>
+</nav>
+<div id="user-info" style="display:none;"></div>
+    
+  </header>
+  
+  <main>
+   
+
+    <section id="christmasSpecials">
+      <a href="christmas-items.html">
+        <img src="christmas.jpg" alt="Christmas Specials">
+      </a>
+    </section>
+
+    <section id="about-us">
+      <h2>About Us</h2>
+      <p>Welcome to Menna's Goods, where we bake with love and the finest ingredients. Our passion is creating delightful treats that bring joy to your day.</p>
+    </section>
+    
+    <section id="gift-cards">
+      <h2>Gift Cards</h2>
+      <p>Share the love of baked goods with a gift card. Available in various amounts to suit any occasion.</p>
+    </section>
+
+    <section id="shipping">
+      <h2>Shipping Information</h2>
+      <p>We ship fresh baked goods across the country. Orders are packed with care to ensure they arrive in perfect condition.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2024 Menna's Goods. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="dark.js"></script>
+  <script src="common.js"></script>
+  <script src="register.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Checkout - Menna's Goods</title>
+    <link rel="stylesheet" href="horia.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <button id="darkModeToggle" onclick="myFunction()"></button>
+
+    <header>
+        <div class="logo-container">
+            <a href="index.html">
+                <img src="logo.jpg" alt="Menna's Goods Logo" class="logo" />
+            </a>
+            <h1>Menna's Goods</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="gift-cards.html">Gift Cards</a></li>
+                <li><a href="shipping.html">Shipping</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="faqs.html">FAQs</a></li>
+                <li id="nav-login"><a href="login.html">Login</a></li>
+                <li id="nav-register"><a href="register.html">Register</a></li>
+                <li id="nav-logout" style="display:none"><a href="#">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Checkout</h2>
+        <form action="checkout.php" method="POST" class="checkout-form">
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="full_name">Full Name</label>
+                <input type="text" id="full_name" name="full_name" required />
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10,15}" placeholder="Enter your phone number" required />
+            </fieldset>
+
+            <fieldset>
+                <legend>Shipping Information</legend>
+
+                <label for="address">Address</label>
+                <textarea id="address" name="address" rows="4" required></textarea>
+
+                <label for="city">City</label>
+                <select id="city" name="city" required>
+                    <option value="">-- Select your city --</option>
+                    <option value="Cairo">Cairo</option>
+                    <option value="Alexandria">Alexandria</option>
+                    <option value="Mansoura">Mansoura</option>
+                    <option value="New Damietta">New Damietta</option>
+                </select>
+
+                <label for="postal_code">Postal Code</label>
+                <input type="text" id="postal_code" name="postal_code" required />
+            </fieldset>
+
+            <button type="submit" class="btn-primary">Place Order</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2024 Menna's Goods. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="dark.js"></script>
+    <script src="js.js"></script>
+    <script src="common.js"></script>
+    <script src="register.js"></script>
+</body>
+
+</html>

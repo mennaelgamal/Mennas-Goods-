@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - Menna's Goods</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo-container">
+      <a href="index.html">
+        <img src="logo.jpg" alt="Menna's Goods Logo" class="logo">
+      </a>
+      <h1>Menna's Goods</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="gift-cards.html">Gift Cards</a></li>
+        <li><a href="shipping.html">Shipping</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="faqs.html">FAQs</a></li>
+        <li id="nav-login"><a href="login.html">Login</a></li>
+        <li id="nav-register"><a href="register.html">Register</a></li>
+        <li id="nav-logout" style="display: none;"><a href="#">Logout</a></li>
+      </ul>
+    </nav>
+    <div id="user-info"></div>
+  </header>
+
+  <main>
+    <h2>Register</h2>
+    <form id="userForm">
+      <input type="text" name="name" id="name" placeholder="Name" required><br>
+      <input type="email" name="email" id="email" placeholder="Email" required><br>
+      <input type="password" name="password" id="password" placeholder="Password" required><br>
+      <button type="submit" id="submitBtn">Register</button>
+  </form>
+  <div id="error-container" style="display: none;"></div>
+  </main>
+  
+  <script src="script.js"></script>
+  <script src="dark.js"></script>
+  <script src="register.js"></script>
+  
+</body>
+</html>

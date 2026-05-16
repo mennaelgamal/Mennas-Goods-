@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christmas Items - Menna's Goods</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <button id="darkModeToggle" onclick="myFunction()"></button>
+  <header>
+    <div class="logo-container">
+      <a href="index.html">
+        <img src="logo.jpg" alt="Menna's Goods Logo" class="logo">
+      </a>
+      <h1>Menna's Goods</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="gift-cards.html">Gift Cards</a></li>
+        <li><a href="shipping.html">Shipping</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="faqs.html">FAQs</a></li>
+        <li id="nav-login"><a href="login.html">Login</a></li>
+        <li id="nav-register"><a href="register.html">Register</a></li>
+        <li id="nav-logout" style="display: none;"><a href="#">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="menu">
+      <h2>Christmas Items</h2>
+      <div class="menu-items" id="product-list">
+        <!-- Products will be dynamically loaded by menu.js -->
+      </div>
+    </section>
+    <section id="cart">
+      <h2>Shopping Cart</h2>
+      <ul id="cart-items"></ul>
+      <p id="total-price">Total: 0 EGP</p>
+      <button onclick="window.location.href='cart.html'">View Cart</button>
+    </section>
+  </main>
+  <footer>
+    <p>© 2024 Menna's Goods. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+  <script src="dark.js"></script>
+  <script src="common.js"></script>
+  <script src="register.js"></script>
+  <script src="menu.js"></script>
+</body>
+</html>
